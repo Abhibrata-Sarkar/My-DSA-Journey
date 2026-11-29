@@ -82,3 +82,4 @@
 | 80 | [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) | [LeetCode](https://leetcode.com/problems/stone-removal-game/) | Easy | 26 Nov 2026 | 07:09 pm |
 | 81 | [Maximum Number of Items From Sale I](./LeetCode/Medium/Maximum%20Number%20of%20Items%20From%20Sale%20I) | [LeetCode](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/) | Medium | 27 Nov 2026 | 07:05 pm |
 | 82 | [Longest Increasing Subsequence](./LeetCode/Medium/Longest%20Increasing%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | 28 Nov 2026 | 10:17 pm |
+| 83 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 09:13 pm |

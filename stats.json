@@ -1,13 +1,13 @@
 {
-  "totalSolved": 82,
-  "currentStreak": 4,
+  "totalSolved": 83,
+  "currentStreak": 5,
   "maxStreak": 19,
-  "lastSyncDate": "2026-11-28",
+  "lastSyncDate": "2026-11-29",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 23,
     "medium": 50,
-    "hard": 9,
+    "hard": 10,
     "basic": 0
   },
   "syncedProblems": {
@@ -92,7 +92,8 @@
     "LeetCode_Longest_Substring_with_At_Least_K_Repeating_Characters": true,
     "LeetCode_Stone_Removal_Game": true,
     "LeetCode_Maximum_Number_of_Items_From_Sale_I": true,
-    "LeetCode_Longest_Increasing_Subsequence": true
+    "LeetCode_Longest_Increasing_Subsequence": true,
+    "LeetCode_Process_Restricted_Friend_Requests": true
   },
   "activityHistory": {
     "2026-09-28": 9,
@@ -143,9 +144,10 @@
     "2026-11-25": 2,
     "2026-11-26": 1,
     "2026-11-27": 1,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-11-29": 1
   },
   "todayProblems": [
-    "Longest Increasing Subsequence"
+    "Process Restricted Friend Requests"
   ]
 }
