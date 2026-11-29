@@ -84,3 +84,4 @@
 | 82 | [Longest Increasing Subsequence](./LeetCode/Medium/Longest%20Increasing%20Subsequence) | [LeetCode](https://leetcode.com/problems/longest-increasing-subsequence/) | Medium | 28 Nov 2026 | 10:17 pm |
 | 83 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 09:13 pm |
 | 84 | [Count Valid K-Distance Strings](./LeetCode/Medium/Count%20Valid%20K-Distance%20Strings) | [LeetCode](https://leetcode.com/problems/count-valid-k-distance-strings/) | Medium | 29 Nov 2026 | 09:18 pm |
+| 85 | [Find the Mirror Exception](./LeetCode/Easy/Find%20the%20Mirror%20Exception) | [LeetCode](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | 29 Nov 2026 | 09:27 pm |

@@ -1,11 +1,11 @@
 {
-  "totalSolved": 84,
+  "totalSolved": 85,
   "currentStreak": 5,
   "maxStreak": 19,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 23,
+    "easy": 24,
     "medium": 51,
     "hard": 10,
     "basic": 0
@@ -94,7 +94,8 @@
     "LeetCode_Maximum_Number_of_Items_From_Sale_I": true,
     "LeetCode_Longest_Increasing_Subsequence": true,
     "LeetCode_Process_Restricted_Friend_Requests": true,
-    "LeetCode_Count_Valid_K-Distance_Strings": true
+    "LeetCode_Count_Valid_K-Distance_Strings": true,
+    "LeetCode_Find_the_Mirror_Exception": true
   },
   "activityHistory": {
     "2026-09-28": 9,
@@ -146,10 +147,11 @@
     "2026-11-26": 1,
     "2026-11-27": 1,
     "2026-11-28": 1,
-    "2026-11-29": 2
+    "2026-11-29": 3
   },
   "todayProblems": [
     "Process Restricted Friend Requests",
-    "Count Valid K-Distance Strings"
+    "Count Valid K-Distance Strings",
+    "Find the Mirror Exception"
   ]
 }
