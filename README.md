@@ -85,3 +85,4 @@
 | 83 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 09:13 pm |
 | 84 | [Count Valid K-Distance Strings](./LeetCode/Medium/Count%20Valid%20K-Distance%20Strings) | [LeetCode](https://leetcode.com/problems/count-valid-k-distance-strings/) | Medium | 29 Nov 2026 | 09:18 pm |
 | 85 | [Find the Mirror Exception](./LeetCode/Easy/Find%20the%20Mirror%20Exception) | [LeetCode](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | 29 Nov 2026 | 09:27 pm |
+| 86 | [Assign Umbrella on Rainy Days](./LeetCode/Easy/Assign%20Umbrella%20on%20Rainy%20Days) | [LeetCode](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | Easy | 30 Nov 2026 | 05:46 pm |
