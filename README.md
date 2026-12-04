@@ -88,3 +88,4 @@
 | 86 | [Assign Umbrella on Rainy Days](./LeetCode/Easy/Assign%20Umbrella%20on%20Rainy%20Days) | [LeetCode](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | Easy | 30 Nov 2026 | 05:46 pm |
 | 87 | [Minimum Range After Sum Operations](./LeetCode/Medium/Minimum%20Range%20After%20Sum%20Operations) | [LeetCode](https://leetcode.com/problems/minimum-range-after-sum-operations/) | Medium | 30 Nov 2026 | 05:46 pm |
 | 88 | [Word Break](./LeetCode/Medium/Word%20Break) | [LeetCode](https://leetcode.com/problems/word-break/) | Medium | 03 Dec 2026 | 09:51 pm |
+| 89 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 05 Dec 2026 | 01:05 am |

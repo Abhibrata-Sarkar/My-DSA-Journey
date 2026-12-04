@@ -1,11 +1,11 @@
 {
-  "totalSolved": 88,
+  "totalSolved": 89,
   "currentStreak": 1,
   "maxStreak": 19,
-  "lastSyncDate": "2026-12-03",
+  "lastSyncDate": "2026-12-05",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 25,
+    "easy": 26,
     "medium": 53,
     "hard": 10,
     "basic": 0
@@ -98,7 +98,8 @@
     "LeetCode_Find_the_Mirror_Exception": true,
     "LeetCode_Assign_Umbrella_on_Rainy_Days": true,
     "LeetCode_Minimum_Range_After_Sum_Operations": true,
-    "LeetCode_Word_Break": true
+    "LeetCode_Word_Break": true,
+    "LeetCode_First_Matching_Character_From_Both_Ends": true
   },
   "activityHistory": {
     "2026-09-28": 9,
@@ -152,9 +153,10 @@
     "2026-11-28": 1,
     "2026-11-29": 3,
     "2026-11-30": 2,
-    "2026-12-03": 1
+    "2026-12-03": 1,
+    "2026-12-05": 1
   },
   "todayProblems": [
-    "Word Break"
+    "First Matching Character From Both Ends"
   ]
 }
