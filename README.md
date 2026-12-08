@@ -92,3 +92,4 @@
 | 90 | [Resulting String After Adjacent Removals](./LeetCode/Medium/Resulting%20String%20After%20Adjacent%20Removals) | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | 05 Dec 2026 | 12:19 pm |
 | 91 | [K-Step Array Simulation](./LeetCode/Easy/K-Step%20Array%20Simulation) | [LeetCode](https://leetcode.com/problems/k-step-array-simulation/) | Easy | 06 Dec 2026 | 09:30 pm |
 | 92 | [Minimum Steps to Target Cell](./LeetCode/Medium/Minimum%20Steps%20to%20Target%20Cell) | [LeetCode](https://leetcode.com/problems/minimum-steps-to-target-cell/) | Medium | 06 Dec 2026 | 09:30 pm |
+| 93 | [Rotate Image](./LeetCode/Medium/Rotate%20Image) | [LeetCode](https://leetcode.com/problems/rotate-image/) | Medium | 08 Dec 2026 | 07:09 pm |
