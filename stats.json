@@ -1,13 +1,13 @@
 {
-  "totalSolved": 93,
-  "currentStreak": 1,
+  "totalSolved": 94,
+  "currentStreak": 2,
   "maxStreak": 19,
-  "lastSyncDate": "2026-12-08",
+  "lastSyncDate": "2026-12-09",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 27,
     "medium": 56,
-    "hard": 10,
+    "hard": 11,
     "basic": 0
   },
   "syncedProblems": {
@@ -103,7 +103,8 @@
     "LeetCode_Resulting_String_After_Adjacent_Removals": true,
     "LeetCode_K-Step_Array_Simulation": true,
     "LeetCode_Minimum_Steps_to_Target_Cell": true,
-    "LeetCode_Rotate_Image": true
+    "LeetCode_Rotate_Image": true,
+    "LeetCode_Match_Substring_After_Replacement": true
   },
   "activityHistory": {
     "2026-09-28": 9,
@@ -160,9 +161,10 @@
     "2026-12-03": 1,
     "2026-12-05": 2,
     "2026-12-06": 2,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
   },
   "todayProblems": [
-    "Rotate Image"
+    "Match Substring After Replacement"
   ]
 }
