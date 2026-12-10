@@ -94,3 +94,4 @@
 | 92 | [Minimum Steps to Target Cell](./LeetCode/Medium/Minimum%20Steps%20to%20Target%20Cell) | [LeetCode](https://leetcode.com/problems/minimum-steps-to-target-cell/) | Medium | 06 Dec 2026 | 09:30 pm |
 | 93 | [Rotate Image](./LeetCode/Medium/Rotate%20Image) | [LeetCode](https://leetcode.com/problems/rotate-image/) | Medium | 08 Dec 2026 | 07:09 pm |
 | 94 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 10:19 pm |
+| 95 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 11:45 am |
