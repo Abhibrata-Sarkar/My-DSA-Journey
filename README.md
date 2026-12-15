@@ -96,3 +96,4 @@
 | 94 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 10:19 pm |
 | 95 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 11:45 am |
 | 96 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 10:33 pm |
+| 97 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 05:05 pm |
