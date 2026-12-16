@@ -97,3 +97,4 @@
 | 95 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 11:45 am |
 | 96 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 10:33 pm |
 | 97 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 05:05 pm |
+| 98 | [Count Pairs With Equal Digit Sum and Index Gap](./LeetCode/Medium/Count%20Pairs%20With%20Equal%20Digit%20Sum%20and%20Index%20Gap) | [LeetCode](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | Medium | 17 Dec 2026 | 12:48 am |
