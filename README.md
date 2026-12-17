@@ -99,3 +99,4 @@
 | 97 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 05:05 pm |
 | 98 | [Count Pairs With Equal Digit Sum and Index Gap](./LeetCode/Medium/Count%20Pairs%20With%20Equal%20Digit%20Sum%20and%20Index%20Gap) | [LeetCode](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | Medium | 17 Dec 2026 | 12:48 am |
 | 99 | [Longest Arithmetic Sequence After Changing At Most One Element](./LeetCode/Medium/Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | 17 Dec 2026 | 04:45 pm |
+| 100 | [Set Matrix Zeroes](./LeetCode/Medium/Set%20Matrix%20Zeroes) | [LeetCode](https://leetcode.com/problems/set-matrix-zeroes/) | Medium | 17 Dec 2026 | 05:17 pm |
