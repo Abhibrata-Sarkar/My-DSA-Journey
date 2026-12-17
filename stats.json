@@ -1,12 +1,12 @@
 {
-  "totalSolved": 98,
+  "totalSolved": 99,
   "currentStreak": 1,
   "maxStreak": 19,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 27,
-    "medium": 60,
+    "medium": 61,
     "hard": 11,
     "basic": 0
   },
@@ -108,7 +108,8 @@
     "LeetCode_Replace_Elements_in_an_Array": true,
     "LeetCode_Subsequence_After_One_Replacement": true,
     "LeetCode_Find_All_Groups_of_Farmland": true,
-    "LeetCode_Count_Pairs_With_Equal_Digit_Sum_and_Index_Gap": true
+    "LeetCode_Count_Pairs_With_Equal_Digit_Sum_and_Index_Gap": true,
+    "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true
   },
   "activityHistory": {
     "2026-09-28": 9,
@@ -170,9 +171,10 @@
     "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-15": 1,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "todayProblems": [
-    "Count Pairs With Equal Digit Sum and Index Gap"
+    "Count Pairs With Equal Digit Sum and Index Gap",
+    "Longest Arithmetic Sequence After Changing At Most One Element"
   ]
 }
