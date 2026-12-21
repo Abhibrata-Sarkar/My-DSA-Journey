@@ -1,12 +1,12 @@
 {
-  "totalSolved": 102,
-  "currentStreak": 1,
+  "totalSolved": 103,
+  "currentStreak": 2,
   "maxStreak": 19,
-  "lastSyncDate": "2026-12-20",
+  "lastSyncDate": "2026-12-21",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 28,
-    "medium": 63,
+    "medium": 64,
     "hard": 11,
     "basic": 0
   },
@@ -112,7 +112,8 @@
     "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true,
     "LeetCode_Set_Matrix_Zeroes": true,
     "LeetCode_Container_With_Most_Water": true,
-    "LeetCode_Total_Character_Score": true
+    "LeetCode_Total_Character_Score": true,
+    "LeetCode_Sum_of_Subarray_Extremum_Ratios_III": true
   },
   "activityHistory": {
     "2026-09-28": 9,
@@ -175,9 +176,10 @@
     "2026-12-11": 1,
     "2026-12-15": 1,
     "2026-12-17": 4,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-21": 1
   },
   "todayProblems": [
-    "Total Character Score"
+    "Sum of Subarray Extremum Ratios III"
   ]
 }
