@@ -1,12 +1,12 @@
 {
-  "totalSolved": 104,
-  "currentStreak": 3,
+  "totalSolved": 105,
+  "currentStreak": 1,
   "maxStreak": 19,
-  "lastSyncDate": "2026-12-22",
+  "lastSyncDate": "2026-12-24",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 29,
-    "medium": 64,
+    "medium": 65,
     "hard": 11,
     "basic": 0
   },
@@ -114,7 +114,8 @@
     "LeetCode_Container_With_Most_Water": true,
     "LeetCode_Total_Character_Score": true,
     "LeetCode_Sum_of_Subarray_Extremum_Ratios_III": true,
-    "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true
+    "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
+    "LeetCode_Largest_Divisible_Subset": true
   },
   "activityHistory": {
     "2026-09-28": 9,
@@ -179,9 +180,10 @@
     "2026-12-17": 4,
     "2026-12-20": 1,
     "2026-12-21": 1,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-24": 1
   },
   "todayProblems": [
-    "Minimum Deletions for At Most K Distinct Characters"
+    "Largest Divisible Subset"
   ]
 }
