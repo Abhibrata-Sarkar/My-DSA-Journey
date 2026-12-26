@@ -105,3 +105,4 @@
 | 103 | [Sum of Subarray Extremum Ratios III](./LeetCode/Medium/Sum%20of%20Subarray%20Extremum%20Ratios%20III) | [LeetCode](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | Medium | 21 Dec 2026 | 10:26 pm |
 | 104 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 12:26 pm |
 | 105 | [Largest Divisible Subset](./LeetCode/Medium/Largest%20Divisible%20Subset) | [LeetCode](https://leetcode.com/problems/largest-divisible-subset/) | Medium | 24 Dec 2026 | 01:58 am |
+| 106 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 06:38 pm |
