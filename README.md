@@ -109,3 +109,4 @@
 | 107 | [Maximum Reachable Level](./LeetCode/Easy/Maximum%20Reachable%20Level) | [LeetCode](https://leetcode.com/problems/maximum-reachable-level/) | Easy | 27 Dec 2026 | 11:29 am |
 | 108 | [Permutation Difference Between Two Strings II](./LeetCode/Medium/Permutation%20Difference%20Between%20Two%20Strings%20II) | [LeetCode](https://leetcode.com/problems/permutation-difference-between-two-strings-ii/) | Medium | 27 Dec 2026 | 11:51 am |
 | 109 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 10:55 pm |
+| 110 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 07:39 pm |
